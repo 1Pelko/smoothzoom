@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Smooth Zoom</title>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#1F3A5F"/>
+  <circle cx="112" cy="112" r="62" fill="#2F5D8C" stroke="#FFFFFF" stroke-width="14"/>
+  <line x1="88" y1="112" x2="136" y2="112" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="112" y1="88" x2="112" y2="136" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="158" y1="158" x2="204" y2="204" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round"/>
+</svg>

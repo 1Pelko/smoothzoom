@@ -1,5 +1,7 @@
 # Smooth Zoom
 
+<p align="center"><img src="icons/smoothzoom.png" width="128" alt="Smooth Zoom"></p>
+
 [Polski](README.pl.md)
 
 A screen magnifier for GNOME Shell. A movable lens follows your cursor and shows the area around it magnified, smoothly and on any monitor.

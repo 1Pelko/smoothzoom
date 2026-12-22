@@ -1,5 +1,7 @@
 # Smooth Zoom
 
+<p align="center"><img src="icons/smoothzoom.png" width="128" alt="Smooth Zoom"></p>
+
 [English](README.md)
 
 Lupa ekranowa dla GNOME Shell. Przesuwalna lupa podąża za kursorem i pokazuje powiększony obszar wokół niego, płynnie i na dowolnym monitorze.
