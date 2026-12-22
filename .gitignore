@@ -1,0 +1,13 @@
+schemas/gschemas.compiled
+docs/
+.claude/
+.agents/
+node_modules/
+*.zip
+*.zip
+zoomer-before-*.js
+schemas/gschemas.compiled
+zoomer-C3.2-stable.js
+zoomer-after-frame-menu.js
+zoomer.js-2026-09-09-backup
+schemas/gschema-2026-09-09-backup.xml
