@@ -64,6 +64,16 @@ gnome-extensions enable smoothzoom@1pelko.github.io
 
 On Wayland, log out and log in again after installing or updating so that GNOME Shell loads the new code.
 
+## Launcher (optional)
+
+To add a "Smooth Zoom" entry with the icon to the application menu, so the magnifier can be toggled with a click or pinned to the dock, run this from the project folder:
+
+```bash
+./launcher/install-launcher.sh
+```
+
+The launcher only works while the extension is enabled. If the icon does not change right away, log out and log in again.
+
 ## Compatibility
 
 Developed and tested on GNOME Shell 50 (Ubuntu 26.04 LTS). The metadata lists GNOME Shell 45 to 50, but versions other than 50 have not been tested.

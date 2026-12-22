@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Smooth Zoom
+Comment=Toggle the Smooth Zoom magnifier
+Comment[pl]=Uruchom / wyłącz lupę Smooth Zoom
+Exec=gdbus call --session --dest org.gnome.Shell.Extensions.SmoothZoom --object-path /org/gnome/Shell/Extensions/SmoothZoom --method org.gnome.Shell.Extensions.SmoothZoom.ToggleZoom
+Icon=smoothzoom
+Terminal=false
+Type=Application
+Categories=Utility;Accessibility;
+Keywords=zoom;magnifier;lupa;powiększenie;

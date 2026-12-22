@@ -62,6 +62,16 @@ gnome-extensions enable smoothzoom@1pelko.github.io
 
 W Waylandzie po instalacji lub aktualizacji trzeba się wylogować i zalogować ponownie, żeby GNOME Shell wczytał nowy kod.
 
+## Launcher (opcjonalnie)
+
+Żeby dodać pozycję „Smooth Zoom” z ikoną do menu aplikacji, dzięki której lupę można włączać kliknięciem lub przypiąć do zasobnika, uruchom w folderze projektu:
+
+```bash
+./launcher/install-launcher.sh
+```
+
+Launcher działa tylko wtedy, gdy rozszerzenie jest włączone. Jeśli ikona nie zmieni się od razu, wyloguj się i zaloguj ponownie.
+
 ## Zgodność
 
 Rozwijane i testowane na GNOME Shell 50 (Ubuntu 26.04 LTS). Metadane wymieniają GNOME Shell od 45 do 50, ale wersje inne niż 50 nie były testowane.
