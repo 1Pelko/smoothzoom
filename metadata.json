@@ -1,5 +1,5 @@
 {
-  "uuid": "smoothzoom@kevinchappell.github.io",
+  "uuid": "smoothzoom@1pelko.github.io",
   "name": "Smooth Zoom",
   "description": "Per-monitor cursor-following zoom with hotkey control.",
   "shell-version": [
@@ -10,7 +10,7 @@
     "49",
     "50"
   ],
-  "url": "https://github.com/kevinchappell/smoothzoom",
+  "url": "https://github.com/1Pelko/smoothzoom",
   "settings-schema": "org.gnome.shell.extensions.smoothzoom",
   "version": 4
 }

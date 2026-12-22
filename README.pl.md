@@ -47,8 +47,8 @@ Zbudowanie i instalacja ze źródeł:
 
 ```bash
 make pack
-gnome-extensions install --force smoothzoom@kevinchappell.github.io.zip
-gnome-extensions enable smoothzoom@kevinchappell.github.io
+gnome-extensions install --force smoothzoom@1pelko.github.io.zip
+gnome-extensions enable smoothzoom@1pelko.github.io
 ```
 
 W Waylandzie po instalacji lub aktualizacji trzeba się wylogować i zalogować ponownie, żeby GNOME Shell wczytał nowy kod.

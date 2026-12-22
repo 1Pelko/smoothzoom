@@ -24,12 +24,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kevinchappell/smoothzoom.git"
+    "url": "https://github.com/1Pelko/smoothzoom.git"
   },
   "bugs": {
-    "url": "https://github.com/kevinchappell/smoothzoom/issues"
+    "url": "https://github.com/1Pelko/smoothzoom/issues"
   },
-  "homepage": "https://github.com/kevinchappell/smoothzoom#readme",
+  "homepage": "https://github.com/1Pelko/smoothzoom#readme",
   "devDependencies": {
     "@commitlint/cli": "^19.5.0",
     "@commitlint/config-conventional": "^19.5.0",

@@ -6,7 +6,7 @@
 set -e
 
 # Extension details
-EXTENSION_UUID="smoothzoom@kevinchappell.github.io"
+EXTENSION_UUID="smoothzoom@1pelko.github.io"
 EXTENSION_DIR="$HOME/.local/share/gnome-shell/extensions/$EXTENSION_UUID"
 SOURCE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 

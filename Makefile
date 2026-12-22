@@ -1,6 +1,6 @@
 # Makefile for GNOME Extension Development
 
-UUID = smoothzoom@kevinchappell.github.io
+UUID = smoothzoom@1pelko.github.io
 
 .PHONY: install reload enable disable status watch nested test logs uninstall clean pack schemas help
 

@@ -49,8 +49,8 @@ Build and install from source:
 
 ```bash
 make pack
-gnome-extensions install --force smoothzoom@kevinchappell.github.io.zip
-gnome-extensions enable smoothzoom@kevinchappell.github.io
+gnome-extensions install --force smoothzoom@1pelko.github.io.zip
+gnome-extensions enable smoothzoom@1pelko.github.io
 ```
 
 On Wayland, log out and log in again after installing or updating so that GNOME Shell loads the new code.
