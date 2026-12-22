@@ -1,3 +1,6 @@
+// Parts of this file were written with AI assistance (Claude) and tested by the author.
+// Not reviewed by, nor submitted to, extensions.gnome.org.
+
 import Clutter from 'gi://Clutter';
 import GLib from 'gi://GLib';
 import Meta from 'gi://Meta';

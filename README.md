@@ -65,6 +65,10 @@ Developed and tested on GNOME Shell 50 (Ubuntu 26.04 LTS). The metadata lists GN
 
 - The context menu is in Polish only.
 
+## AI assistance
+
+Large parts of the changes made to the original project (lens menu, fullscreen fix, always-on-top behaviour, remembered settings) were written with the help of Claude, an AI assistant by Anthropic, and tested by hand by the author. The code has not been reviewed by the GNOME extensions team and is not published on extensions.gnome.org. It is distributed through GitHub only.
+
 ## Credits and license
 
 This project is based on [Smooth Zoom](https://github.com/kevinchappell/smoothzoom) by Kevin Chappell and has been substantially changed. Released under the MIT License, see [LICENSE](LICENSE).

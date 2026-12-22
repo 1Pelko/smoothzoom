@@ -63,6 +63,10 @@ Rozwijane i testowane na GNOME Shell 50 (Ubuntu 26.04 LTS). Metadane wymieniają
 
 - Menu kontekstowe jest tylko po polsku.
 
+## Pomoc AI
+
+Duża część zmian wprowadzonych w oryginalnym projekcie (menu lupy, poprawka pełnego ekranu, zachowanie „Zawsze na wierzchu”, zapamiętywanie ustawień) powstała z pomocą Claude, asystenta AI firmy Anthropic, i została przetestowana ręcznie przez autora. Kod nie przeszedł recenzji zespołu GNOME Extensions i nie jest opublikowany na extensions.gnome.org. Dystrybucja odbywa się wyłącznie przez GitHub.
+
 ## Autorzy i licencja
 
 Projekt powstał na bazie [Smooth Zoom](https://github.com/kevinchappell/smoothzoom) autorstwa Kevina Chappella i został istotnie zmieniony. Udostępniany na licencji MIT, zobacz [LICENSE](LICENSE).
