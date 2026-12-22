@@ -39,7 +39,7 @@ Lupa ekranowa dla GNOME Shell. Przesuwalna lupa podąża za kursorem i pokazuje 
 
 ## Ustawienia
 
-Poziom powiększenia, rozmiar lupy, płynność śledzenia i położenie początkowe wybrane w menu pod prawym przyciskiem myszy są zapamiętywane między sesjami.
+Poziom powiększenia, rozmiar lupy, płynność śledzenia, położenie początkowe, styl ramki i „Zawsze na wierzchu” wybrane w menu pod prawym przyciskiem myszy są zapamiętywane między sesjami.
 
 Okno ustawień (aplikacja Rozszerzenia) pozwala dodatkowo zmienić domyślny poziom powiększenia, czas animacji, płynność kursora, automatyczny start śledzenia przy włączeniu lupy oraz oba skróty klawiszowe. Jest obecnie tylko po angielsku.
 
@@ -61,7 +61,6 @@ Rozwijane i testowane na GNOME Shell 50 (Ubuntu 26.04 LTS). Metadane wymieniają
 
 ## Znane ograniczenia
 
-- Styl ramki i „Zawsze na wierzchu” nie są jeszcze zapamiętywane po wylogowaniu i wracają do ustawień domyślnych.
 - Menu kontekstowe jest tylko po polsku.
 
 ## Autorzy i licencja

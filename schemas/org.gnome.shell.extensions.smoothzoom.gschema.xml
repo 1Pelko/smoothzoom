@@ -50,5 +50,15 @@
       <default><![CDATA[['<Super>x']]]></default>
       <summary>Toggle follow (pause/resume while zoomed)</summary>
     </key>
+    <key name="frame-style" type="s">
+      <default>"strong"</default>
+      <summary>Lens frame style</summary>
+      <description>Frame around the lens: none, subtle or strong.</description>
+    </key>
+    <key name="always-on-top" type="b">
+      <default>true</default>
+      <summary>Keep lens always on top</summary>
+      <description>When off, the lens hides while the active window covers it.</description>
+    </key>
   </schema>
 </schemalist>

@@ -60,7 +60,9 @@ export class Zoomer {
 
         // Visual frame around the magnifier.
         this._frame = null;
-        this._frameStyle = 'strong';
+        this._frameStyle = ['none', 'subtle', 'strong'].includes(settings.get_string('frame-style'))
+            ? settings.get_string('frame-style')
+            : 'strong';
 
 
     }
@@ -302,7 +304,8 @@ export class Zoomer {
         this._zoomActor.add_child(this._clone);
 
         global.stage.add_child(this._container);
-        this._alwaysOnTop = true;
+        this.setFrameStyle(this._frameStyle);
+        this._alwaysOnTop = this._settings.get_boolean('always-on-top');
         this._setOnTop(true);
         this._stopOcclusionWatch();
         this._occlusionTimer = setInterval(() => this._checkOcclusion(), 200);
@@ -580,6 +583,7 @@ export class Zoomer {
         };
         onTopItem.connect('activate', () => {
             this._alwaysOnTop = this._alwaysOnTop === false;
+            this._settings.set_boolean('always-on-top', this._alwaysOnTop);
             this._checkOcclusion();
             updateOnTopItem();
         });
@@ -722,6 +726,7 @@ export class Zoomer {
             return;
 
         this._frameStyle = style;
+        this._settings.set_string('frame-style', style);
 
         const borderWidth = style === "none" ? 0 : style === "subtle" ? 2 : 3;
         this._frame.set_style(`background-color: transparent; border: ${borderWidth}px solid rgba(255, 255, 255, 0.92); border-radius: 16px;`);

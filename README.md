@@ -41,7 +41,7 @@ The menu is currently in Polish.
 
 ## Preferences
 
-Zoom level, lens size, follow smoothness and starting position chosen in the right-click menu are saved between sessions.
+Zoom level, lens size, follow smoothness, starting position, frame style and "Always on top" chosen in the right-click menu are saved between sessions.
 
 The preferences window (GNOME Extensions app) also lets you change the default zoom level, the animation duration, the cursor smoothing, whether following starts automatically on zoom-in, and both hotkeys. It is currently in English.
 
@@ -63,7 +63,6 @@ Developed and tested on GNOME Shell 50 (Ubuntu 26.04 LTS). The metadata lists GN
 
 ## Known limitations
 
-- Frame style and "Always on top" are not yet remembered after logging out and return to their defaults.
 - The context menu is in Polish only.
 
 ## Credits and license
