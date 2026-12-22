@@ -45,7 +45,14 @@ Okno ustawień (aplikacja Rozszerzenia) pozwala dodatkowo zmienić domyślny poz
 
 ## Instalacja
 
-Zbudowanie i instalacja ze źródeł:
+Pobierz najnowszy plik `.zip` ze strony [Wydań](https://github.com/1Pelko/smoothzoom/releases) i zainstaluj go:
+
+```bash
+gnome-extensions install --force smoothzoom@1pelko.github.io.zip
+gnome-extensions enable smoothzoom@1pelko.github.io
+```
+
+Albo zbuduj i zainstaluj ze źródeł:
 
 ```bash
 make pack

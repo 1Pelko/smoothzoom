@@ -47,7 +47,14 @@ The preferences window (GNOME Extensions app) also lets you change the default z
 
 ## Installation
 
-Build and install from source:
+Download the latest `.zip` from the [Releases](https://github.com/1Pelko/smoothzoom/releases) page and install it:
+
+```bash
+gnome-extensions install --force smoothzoom@1pelko.github.io.zip
+gnome-extensions enable smoothzoom@1pelko.github.io
+```
+
+Or build and install from source:
 
 ```bash
 make pack
