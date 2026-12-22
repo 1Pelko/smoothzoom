@@ -116,7 +116,32 @@ export class Zoomer {
         this._unredirectDisabled = active;
     }
 
+    _checkOcclusion() {
+        if (!this._container || this._contextMenu?.isOpen)
+            return;
+        let covered = false;
+        const win = global.display.focus_window;
+        // window_type 1 = pulpit
+        if (this._alwaysOnTop === false && win && !win.minimized &&
+            win.window_type !== 1) {
+            const r = win.get_frame_rect();
+            const x = this._container.x;
+            const y = this._container.y;
+            covered = r.x < x + this._lensWidth && r.x + r.width > x &&
+                r.y < y + this._lensHeight && r.y + r.height > y;
+        }
+        this._container.visible = !covered;
+        this._setOnTop(!covered);
+    }
+
+    _stopOcclusionWatch() {
+        if (this._occlusionTimer)
+            clearInterval(this._occlusionTimer);
+        this._occlusionTimer = null;
+    }
+
     _teardown() {
+        this._stopOcclusionWatch();
         this._setOnTop(false);
         this._stopFollow();
         this._stopDragging();
@@ -277,7 +302,10 @@ export class Zoomer {
         this._zoomActor.add_child(this._clone);
 
         global.stage.add_child(this._container);
+        this._alwaysOnTop = true;
         this._setOnTop(true);
+        this._stopOcclusionWatch();
+        this._occlusionTimer = setInterval(() => this._checkOcclusion(), 200);
 
         // Manage the magnifier's context menu and outside-click grab.
         this._contextMenuManager = new PopupMenu.PopupMenuManager(
@@ -545,6 +573,19 @@ export class Zoomer {
         this._contextMenu.addMenuItem(positionMenu);
 
 
+        const onTopItem = new PopupMenu.PopupMenuItem('Zawsze na wierzchu');
+        const updateOnTopItem = () => {
+            onTopItem.label.text = 'Zawsze na wierzchu' +
+                (this._alwaysOnTop !== false ? ' ✓' : '');
+        };
+        onTopItem.connect('activate', () => {
+            this._alwaysOnTop = this._alwaysOnTop === false;
+            this._checkOcclusion();
+            updateOnTopItem();
+        });
+        updateOnTopItem();
+        this._contextMenu.addMenuItem(onTopItem);
+
         Main.uiGroup.add_child(this._contextMenu.actor);
 
         this._contextMenu.open();
@@ -627,6 +668,7 @@ export class Zoomer {
     }
 
     _zoomOut() {
+        this._stopOcclusionWatch();
         this._setOnTop(false);
         if (!this._container || !this._zoomActor) return;
         this._stopFollow();
